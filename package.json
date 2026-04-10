@@ -1,0 +1,15 @@
+{
+  "name": "taskflow",
+  "version": "2.0.0",
+  "description": "A full-stack Task Management Application built with MERN Stack",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "start:server": "cd server && npm run dev",
+    "start:client": "cd client && npm run dev",
+    "start": "concurrently \"npm run start:server\" \"npm run start:client\"",
+    "build:client": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
